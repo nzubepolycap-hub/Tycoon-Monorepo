@@ -1,4 +1,4 @@
-# Tycoon Monorepo
+# Tycoan
 
 ## ⚠️ Setup Required
 
